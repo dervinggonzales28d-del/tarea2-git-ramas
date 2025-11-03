@@ -1,1 +1,2 @@
 Proyecto base - Rama principal A
+Cambios en la galería - Rama B
